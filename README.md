@@ -1,4 +1,4 @@
-#👋 Hi, I'm Jungho Kim
+👋 Hi, I'm Jungho Kim
 
 안녕하세요!
 데이터와 클라우드 기술을 공부하고 있는 김정호입니다.
